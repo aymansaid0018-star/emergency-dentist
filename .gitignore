@@ -1,0 +1,10 @@
+﻿# Local working files, not part of the site
+temporary screenshots/
+node_modules/
+.env*
+.claude/
+dist/
+Thumbs.db
+.DS_Store
+.wrangler/
+.dev.vars

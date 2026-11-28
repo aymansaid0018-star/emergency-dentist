@@ -1,0 +1,14 @@
+{
+  // Cloudflare settings: build the site into dist/, serve it as static files,
+  // and run worker.js only for /api/* (the contact and referral forms).
+  "name": "emergency-dentist",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "build": { "command": "node build.mjs" },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  }
+}
